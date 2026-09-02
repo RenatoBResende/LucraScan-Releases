@@ -18,4 +18,4 @@ Os arquivos ficam disponíveis na seção [Releases](../../releases) deste repos
 2. Execute o arquivo e siga o assistente de instalação.
 3. Alternativamente, o `lucrascan.exe` roda sem instalação (versão portátil).
 
-> O instalador e o executável instalado são assinados com certificado local (self-signed). O Windows SmartScreen pode exibir um aviso na primeira execução — clique em "Mais informações" e depois em "Executar mesmo assim".
+> Os binários desta publicação não estão assinados com certificado digital confiável. O Windows SmartScreen pode exibir um aviso na primeira execução — clique em "Mais informações" e depois em "Executar mesmo assim".
